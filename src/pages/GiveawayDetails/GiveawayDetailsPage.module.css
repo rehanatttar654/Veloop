@@ -1,0 +1,101 @@
+.page {
+  padding: 2rem 0 3.5rem;
+}
+
+.heroCard {
+  border-radius: var(--vl-radius-lg);
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-accent);
+  padding: 2rem;
+}
+
+.visualBox {
+  min-height: 290px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 45%, rgba(124, 58, 237, 0.22), rgba(6, 6, 18, 0.8));
+  border: 1px solid var(--vl-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.prizeImg {
+  max-height: 240px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.balanceBox {
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--vl-border-subtle);
+  margin: 1.25rem 0;
+}
+
+.joinBtn {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: var(--vl-transition);
+}
+
+.joinBtn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.earnBtn {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.joinedBtn {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: var(--vl-emerald);
+  cursor: default;
+}
+
+.infoCard {
+  border-radius: var(--vl-radius-md);
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.stepItem {
+  display: flex;
+  gap: 0.85rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--vl-border-subtle);
+}
+
+.stepItem:last-child {
+  border-bottom: none;
+}
+
+.stepBadge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(124, 58, 237, 0.2);
+  color: var(--vl-primary-light);
+  font-size: 0.75rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

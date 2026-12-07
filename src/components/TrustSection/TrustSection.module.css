@@ -1,0 +1,29 @@
+.section {
+  padding: 1.5rem 0 2rem;
+}
+
+.card {
+  height: 100%;
+  border-radius: var(--vl-radius-md);
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  padding: 1.25rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.iconBox {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.purple { background: rgba(124, 58, 237, 0.16); color: var(--vl-primary-light); }
+.blue { background: var(--vl-blue-soft); color: var(--vl-blue); }
+.emerald { background: var(--vl-emerald-soft); color: var(--vl-emerald); }
+.amber { background: var(--vl-amber-soft); color: var(--vl-amber); }

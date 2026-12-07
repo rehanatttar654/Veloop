@@ -1,0 +1,163 @@
+.card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--vl-radius-md);
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  padding: 1.15rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(167, 139, 250, 0.4);
+  box-shadow: var(--vl-shadow-hover);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.positionBadge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--vl-radius-pill);
+  letter-spacing: 0.03em;
+}
+
+.gold { background: var(--vl-gold-soft); color: var(--vl-gold); border: 1px solid rgba(245, 158, 11, 0.35); }
+.blue { background: var(--vl-blue-soft); color: var(--vl-blue); border: 1px solid rgba(59, 130, 246, 0.35); }
+.emerald { background: var(--vl-emerald-soft); color: var(--vl-emerald); border: 1px solid rgba(16, 185, 129, 0.35); }
+.amber { background: var(--vl-amber-soft); color: var(--vl-amber); border: 1px solid rgba(249, 115, 22, 0.35); }
+.purple { background: rgba(124, 58, 237, 0.18); color: var(--vl-primary-light); border: 1px solid rgba(167, 139, 250, 0.35); }
+
+.winnerTag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--vl-text-muted);
+}
+
+.mediaBox {
+  height: 148px;
+  border-radius: 12px;
+  background: radial-gradient(circle at 50% 50%, rgba(124, 58, 237, 0.16), rgba(6, 6, 18, 0.7));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+}
+
+.prizeImg {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .prizeImg {
+  transform: scale(1.06);
+}
+
+.fallbackIcon {
+  font-size: 3.1rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .fallbackIcon {
+  transform: scale(1.08);
+}
+
+.title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--vl-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.desc {
+  font-size: 0.8rem;
+  color: var(--vl-text-muted);
+  margin-bottom: 0.9rem;
+  line-height: 1.45;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--vl-text-secondary);
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--vl-border-subtle);
+  border-bottom: 1px solid var(--vl-border-subtle);
+  margin-bottom: 0.85rem;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.feeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-bottom: 0.9rem;
+}
+
+.feeLabel {
+  color: var(--vl-text-muted);
+}
+
+.feeValue {
+  font-weight: 700;
+  color: var(--vl-primary-light);
+}
+
+.ctaBtn {
+  margin-top: auto;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  border: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: var(--vl-transition);
+}
+
+.ctaGold { background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); }
+.ctaBlue { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+.ctaEmerald { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+.ctaAmber { background: linear-gradient(135deg, #f97316 0%, #ea580c 100%); }
+.ctaPurple { background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%); }
+
+.ctaBtn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.joinedPill {
+  background: rgba(16, 185, 129, 0.16);
+  color: var(--vl-emerald);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}

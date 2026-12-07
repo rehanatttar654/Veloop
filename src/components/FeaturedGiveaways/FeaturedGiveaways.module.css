@@ -1,0 +1,61 @@
+.panel {
+  border-radius: var(--vl-radius-lg);
+  background: rgba(13, 14, 34, 0.72);
+  border: 1px solid var(--vl-border-subtle);
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.sectionHeading {
+  font-size: 1.3rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.toggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--vl-radius-pill);
+  border: 1px solid var(--vl-border-accent);
+  background: rgba(124, 58, 237, 0.14);
+  color: var(--vl-primary-light);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--vl-transition);
+}
+
+.toggleBtn:hover {
+  background: rgba(124, 58, 237, 0.28);
+  color: #fff;
+}
+
+/* Mobile horizontal scroll/carousel (Rule #40) */
+@media (max-width: 575px) {
+  .panel {
+    padding: 1.15rem;
+  }
+
+  .mobileCarousel {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 0.85rem;
+    padding-bottom: 0.75rem;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .mobileCarousel > div {
+    flex: 0 0 82%;
+    max-width: 82%;
+    scroll-snap-align: start;
+    padding: 0 !important;
+  }
+}

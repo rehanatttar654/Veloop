@@ -1,0 +1,88 @@
+.statsWrapper {
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  border-radius: var(--vl-radius-lg);
+  padding: 1.25rem 1.5rem;
+  backdrop-filter: blur(12px);
+  box-shadow: var(--vl-shadow-card);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.5rem 0.25rem;
+}
+
+.iconBox {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.purple {
+  background: rgba(124, 58, 237, 0.18);
+  color: #c4b5fd;
+}
+
+.blue {
+  background: var(--vl-blue-soft);
+  color: #93c5fd;
+}
+
+.emerald {
+  background: var(--vl-emerald-soft);
+  color: #6ee7b7;
+}
+
+.amber {
+  background: var(--vl-amber-soft);
+  color: #fdba74;
+}
+
+.label {
+  font-size: 0.78rem;
+  color: var(--vl-text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.valueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.value {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--vl-text-primary);
+  line-height: 1.1;
+}
+
+.highlightPurple {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #c4b5fd;
+}
+
+.highlightBlue {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+.highlightEmerald {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #34d399;
+}
+
+.highlightAmber {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #fb923c;
+}

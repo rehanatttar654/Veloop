@@ -1,0 +1,67 @@
+.wrapper {
+  padding: 1.5rem 0;
+}
+
+.tickerShell {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--vl-radius-md);
+  background: linear-gradient(90deg, rgba(124, 58, 237, 0.14), rgba(13, 14, 34, 0.85), rgba(16, 185, 129, 0.12));
+  border: 1px solid var(--vl-border-subtle);
+  padding: 0.85rem 0;
+}
+
+.headerTag {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem 0.55rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vl-text-muted);
+}
+
+.track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: scrollTicker 32s linear infinite;
+  padding: 0 1rem;
+}
+
+.tickerShell:hover .track {
+  animation-play-state: paused;
+}
+
+@keyframes scrollTicker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--vl-radius-pill);
+  background: rgba(6, 6, 18, 0.75);
+  border: 1px solid var(--vl-border-subtle);
+  font-size: 0.84rem;
+  color: var(--vl-text-secondary);
+  white-space: nowrap;
+}
+
+.userId {
+  font-weight: 700;
+  color: var(--vl-primary-light);
+}
+
+.prizeName {
+  font-weight: 700;
+  color: var(--vl-text-primary);
+}

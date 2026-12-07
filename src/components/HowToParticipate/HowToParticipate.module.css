@@ -1,0 +1,104 @@
+.panel {
+  border-radius: var(--vl-radius-lg);
+  background: rgba(13, 14, 34, 0.72);
+  border: 1px solid var(--vl-border-subtle);
+  padding: 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  font-size: 1.25rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin: 1.25rem 0;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 44px;
+  bottom: -18px;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(167, 139, 250, 0.35), rgba(255, 255, 255, 0.05));
+}
+
+.iconCircle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.purple { background: rgba(124, 58, 237, 0.2); color: var(--vl-primary-light); border: 1px solid rgba(167, 139, 250, 0.35); }
+.blue { background: var(--vl-blue-soft); color: var(--vl-blue); border: 1px solid rgba(59, 130, 246, 0.35); }
+.emerald { background: var(--vl-emerald-soft); color: var(--vl-emerald); border: 1px solid rgba(16, 185, 129, 0.35); }
+.gold { background: var(--vl-gold-soft); color: var(--vl-gold); border: 1px solid rgba(245, 158, 11, 0.35); }
+
+.stepNum {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--vl-text-muted);
+  letter-spacing: 0.08em;
+}
+
+.stepTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--vl-text-primary);
+  margin: 0.1rem 0 0.2rem;
+}
+
+.stepDesc {
+  font-size: 0.8rem;
+  color: var(--vl-text-muted);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.rulesBtn {
+  margin-top: auto;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--vl-border-subtle);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--vl-text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: var(--vl-transition);
+}
+
+.rulesBtn:hover {
+  border-color: var(--vl-border-accent);
+  color: #fff;
+  background: rgba(124, 58, 237, 0.16);
+}

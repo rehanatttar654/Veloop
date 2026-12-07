@@ -1,0 +1,46 @@
+:root {
+  /* Core Surfaces */
+  --vl-bg-canvas: #060612;
+  --vl-bg-elevated: #0d0e22;
+  --vl-bg-card: rgba(18, 20, 44, 0.78);
+  --vl-bg-card-hover: rgba(25, 28, 60, 0.92);
+  --vl-bg-glass: rgba(255, 255, 255, 0.04);
+
+  /* Borders */
+  --vl-border-subtle: rgba(255, 255, 255, 0.08);
+  --vl-border-accent: rgba(139, 92, 246, 0.35);
+  --vl-border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Brand & Accents */
+  --vl-primary: #7c3aed;
+  --vl-primary-light: #a78bfa;
+  --vl-primary-glow: rgba(124, 58, 237, 0.28);
+  --vl-gold: #f59e0b;
+  --vl-gold-soft: rgba(245, 158, 11, 0.14);
+  --vl-blue: #3b82f6;
+  --vl-blue-soft: rgba(59, 130, 246, 0.14);
+  --vl-emerald: #10b981;
+  --vl-emerald-soft: rgba(16, 185, 129, 0.14);
+  --vl-amber: #f97316;
+  --vl-amber-soft: rgba(249, 115, 22, 0.14);
+  --vl-danger: #ef4444;
+  --vl-danger-soft: rgba(239, 68, 68, 0.14);
+
+  /* Typography */
+  --vl-text-primary: #f8fafc;
+  --vl-text-secondary: #cbd5e1;
+  --vl-text-muted: #94a3b8;
+
+  /* Spacing & Radius */
+  --vl-radius-sm: 10px;
+  --vl-radius-md: 16px;
+  --vl-radius-lg: 24px;
+  --vl-radius-pill: 999px;
+
+  /* Shadows */
+  --vl-shadow-card: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --vl-shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(167, 139, 250, 0.25);
+
+  /* Transitions */
+  --vl-transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}

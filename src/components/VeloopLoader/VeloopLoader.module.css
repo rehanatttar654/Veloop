@@ -1,0 +1,121 @@
+.loaderWrap {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.emblemContainer {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.pulseRing {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(167, 139, 250, 0.35);
+}
+
+.giftBox {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(124, 58, 237, 0.28), rgba(245, 158, 11, 0.18));
+  border: 1px solid rgba(167, 139, 250, 0.45);
+  display: grid;
+  place-items: center;
+  color: var(--vl-gold);
+  box-shadow: 0 12px 32px rgba(124, 58, 237, 0.25);
+}
+
+.loaderTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--vl-text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.loaderMessage {
+  font-size: 0.92rem;
+  color: var(--vl-text-muted);
+  min-height: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.dots {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vl-primary-light);
+}
+
+.stateCard {
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  border-radius: var(--vl-radius-lg);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  max-width: 520px;
+  margin: 3rem auto;
+}
+
+.stateIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1.1rem;
+  background: var(--vl-bg-glass);
+  border: 1px solid var(--vl-border-subtle);
+  color: var(--vl-primary-light);
+}
+
+.errorIcon {
+  color: #fca5a5;
+  background: var(--vl-danger-soft);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.retryBtn {
+  margin-top: 1.2rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: var(--vl-radius-pill);
+  border: none;
+  background: linear-gradient(135deg, #7c3aed, #6366f1);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: var(--vl-transition);
+}
+
+.retryBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px var(--vl-primary-glow);
+}
+
+.skeletonCard {
+  background: var(--vl-bg-card);
+  border: 1px solid var(--vl-border-subtle);
+  border-radius: var(--vl-radius-md);
+  padding: 1.25rem;
+  height: 100%;
+}

@@ -1,0 +1,63 @@
+.container {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1045;
+  max-width: 330px;
+}
+
+.toggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--vl-radius-pill);
+  background: rgba(15, 17, 40, 0.94);
+  border: 1px solid var(--vl-border-accent);
+  color: var(--vl-text-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.panel {
+  margin-bottom: 0.55rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background: rgba(12, 13, 32, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--vl-border-accent);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
+  font-size: 0.76rem;
+}
+
+.groupTitle {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vl-text-muted);
+  margin: 0.55rem 0 0.3rem;
+}
+
+.btnRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  border: 1px solid var(--vl-border-subtle);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--vl-text-secondary);
+  padding: 0.25rem 0.55rem;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.chipActive {
+  background: var(--vl-primary);
+  border-color: var(--vl-primary-light);
+  color: #fff;
+}
